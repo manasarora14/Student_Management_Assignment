@@ -1,0 +1,135 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Updated Background: Deep forest emerald mesh gradient */
+  background-color: #061014;
+  background-image: 
+    radial-gradient(at 10% 20%, rgba(16, 185, 129, 0.12) 0px, transparent 45%),
+    radial-gradient(at 90% 80%, rgba(5, 150, 105, 0.1) 0px, transparent 45%);
+}
+
+.register-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 85vh;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 480px; /* Slightly wider for complex forms */
+
+  /* Semi-transparent dark surface */
+  background: rgba(15, 25, 30, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 32px; /* Softer corners */
+  padding: 40px;
+  
+  box-shadow: 
+    0 20px 60px -15px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(16, 185, 129, 0.05);
+}
+
+h2 {
+  margin: 0 0 8px 0;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  color: #ecfdf5;
+  letter-spacing: -0.8px;
+}
+
+.sub {
+  text-align: center;
+  margin: 0 0 28px 0;
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+.lbl {
+  display: block;
+  margin: 16px 0 6px 4px;
+  font-size: 12px;
+  text-transform: uppercase; /* Distinct style change */
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  color: #10b981; /* Brand color labels */
+}
+
+input {
+  width: 100%;
+  height: 50px;
+  box-sizing: border-box;
+  padding: 0 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  outline: none;
+
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #f1f5f9;
+  transition: all 0.25s ease;
+}
+
+input:focus {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.05);
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.15);
+}
+
+button {
+  width: 100%;
+  height: 52px;
+  margin-top: 24px;
+
+  border: 0;
+  border-radius: 16px;
+  cursor: pointer;
+
+  font-weight: 700;
+  font-size: 15px;
+  color: #061014; /* Dark text on light button */
+
+  /* Vibrant Emerald Gradient */
+  background: linear-gradient(135deg, #34d399, #10b981);
+  box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px -5px rgba(16, 185, 129, 0.5);
+  filter: brightness(1.05);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.helper {
+  margin: 24px 0 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+}
+
+a {
+  color: #34d399;
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+}
+
+a:hover {
+  border-bottom: 1px solid #34d399;
+}
